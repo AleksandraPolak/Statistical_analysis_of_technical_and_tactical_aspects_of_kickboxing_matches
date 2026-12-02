@@ -1,2 +1,3 @@
 # Statistical_analysis_of_technical_and_tactical_aspects_of_kickboxing_matches
-Statistical analysis of technical and tactical aspects of kickboxing matches using R, including hypothesis testing, ordinal logistic regression, and binary logistic regression.
+
+Statistical analysis of kickboxing bouts using data collected from competition video recordings and survey responses. Examines the relationship between scoring techniques, weight category, age category, sex, and bout round. Combines descriptive statistics, data visualization, Pearson's and likelihood-ratio chi-square tests, ordinal logistic regression, and binary logistic regression to investigate technique distributions and the association between corner color and winning probability. The analysis also explores Simpson's paradox and compares observed competition data with survey responses.
